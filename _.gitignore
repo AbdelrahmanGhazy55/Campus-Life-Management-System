@@ -1,0 +1,7 @@
+# Compiled files and IDE settings
+*.class
+*.iml
+.idea/
+out/
+.vscode/
+.DS_Store
